@@ -23,7 +23,7 @@ Return JSON:
 "title": "",
 "content": "<h2>...</h2>",
 "seoTitle": "",
-"seoDescription": "",
+"seoDescriptionssssss": "",
 "tags": []
 }`
     });
