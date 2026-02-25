@@ -49,7 +49,7 @@ export default function BlogForm({ initialData, editMode }: any) {
         `http://localhost:5000/api/blog/${initialData._id}`,
         payload
       );
-      // alert("Updated");
+      // alert("Updatesssssssd");
     } else {
       await axios.post("http://localhost:5000/api/blog", payload);
       // alert("Created");
