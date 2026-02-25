@@ -24,3 +24,21 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+/* FIX QUILL TEXT VISIBILITY */
+.ql-editor {
+  color: #111 !important;
+  min-height: 220px;
+  font-size: 16px;
+}
+
+.ql-container {
+  background: #ffffff;
+}
+
+.ql-toolbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+

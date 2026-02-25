@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./src/components/layout/Navbar";
+import CookieBanner from "../app/src/components/CookieBanner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,9 +28,18 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        
       >
+           <Navbar />
         {children}
+        <CookieBanner />
+              <footer className="bg-gray-900 text-gray-400 py-10 mt-20 text-center">
+  <p>© 2026 My Blog Website. All rights reserved.</p>
+</footer>
+
       </body>
+
+
     </html>
   );
 }
